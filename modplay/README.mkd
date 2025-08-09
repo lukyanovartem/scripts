@@ -1,0 +1,5 @@
+A quick hack to play tracker music on *nix. Uses best in the world playback engines Unix Amiga Delitracker Emulator and ~~BASS audio library~~ OpenMPT. Plays modules packed in archives, like taken from Amiga Music Preservation site and also scrobbles to Last.fm.
+
+1. Install dependendencies: coreutils curl dtrx uade123 openmpt123 sidplayfp libnotify
+2. Edit settings at the top of script or ~/.config/modplay/config to match your needs
+3. Run this script as `modplay.sh <artist> <file>...`
