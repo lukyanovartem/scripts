@@ -1,0 +1,23 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 0,
+        "narHash": "sha256-y2ZtlIlNTuVJUZCqzZAhIw5rrKP4DOSklev6c8PyCkQ=",
+        "path": "/nix/store/2g8wdl6qgkpk9dhj9rir7zkf9nxnjqzw-source",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/2g8wdl6qgkpk9dhj9rir7zkf9nxnjqzw-source",
+        "type": "path"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
