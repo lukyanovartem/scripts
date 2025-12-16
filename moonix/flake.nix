@@ -1,5 +1,4 @@
 {
-  inputs.nixpkgs.url = "/nix/store/2g8wdl6qgkpk9dhj9rir7zkf9nxnjqzw-source";
   outputs = { self, nixpkgs, ... }:
     let
       system = "x86_64-linux";

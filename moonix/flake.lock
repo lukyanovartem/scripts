@@ -3,13 +3,13 @@
     "nixpkgs": {
       "locked": {
         "lastModified": 0,
-        "narHash": "sha256-y2ZtlIlNTuVJUZCqzZAhIw5rrKP4DOSklev6c8PyCkQ=",
-        "path": "/nix/store/2g8wdl6qgkpk9dhj9rir7zkf9nxnjqzw-source",
+        "narHash": "sha256-x2xCEXUlU4Ap56+t5HaoReOQ/bV/bIQ5rzTn/m+V3HQ=",
+        "path": "/nix/store/lml5bxg41g6ngpaj7by2b8a8kb9jiaya-source",
         "type": "path"
       },
       "original": {
-        "path": "/nix/store/2g8wdl6qgkpk9dhj9rir7zkf9nxnjqzw-source",
-        "type": "path"
+        "id": "nixpkgs",
+        "type": "indirect"
       }
     },
     "root": {
